@@ -18,7 +18,7 @@
 
 ## 安装
 
-1. 到 Releases 下载 `zotero-checkup-1.0.1.xpi`
+1. 到 Releases 下载 `zotero-checkup-1.0.2.xpi`
 2. 打开 Zotero → 工具 → 插件（旧版叫附加组件）
 3. 点右上角齿轮 → 「Install Add-on From File…」（从文件安装插件）
 4. 选下载好的 `.xpi`，重启 Zotero

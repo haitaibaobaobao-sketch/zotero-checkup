@@ -1,4 +1,4 @@
-// Zotero 体检 v1.0.1
+// Zotero 体检 v1.0.2
 // 检查 Word / WPS 的 Zotero 加载项、GB/T 7714 样式、数据目录；缺的加载项一键补齐。
 // 作者：小猫Lolita日记
 var ZoteroCheckup = {

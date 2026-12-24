@@ -3,7 +3,7 @@
 import os, zipfile, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-VER = "1.0.1"
+VER = "1.0.2"
 OUT = os.path.join(HERE, "dist", "zotero-checkup-%s.xpi" % VER)
 FILES = ["manifest.json", "bootstrap.js", "checkup.js", "icon.png", "README.md", "LICENSE"]
 

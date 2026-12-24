@@ -1,7 +1,7 @@
 {
 	"manifest_version": 2,
 	"name": "Zotero 体检",
-	"version": "1.0.1",
+	"version": "1.0.2",
 	"description": "一键检查 Zotero 的 Word / WPS 加载项、GB/T 7714 样式和数据目录，缺什么一键补齐。",
 	"homepage_url": "https://github.com/haitaibaobaobao-sketch/zotero-checkup",
 	"author": "小猫Lolita日记",
@@ -14,7 +14,7 @@
 			"id": "zotero-checkup@haitaibaobaobao-sketch.github.io",
 			"update_url": "https://raw.githubusercontent.com/haitaibaobaobao-sketch/zotero-checkup/main/update.json",
 			"strict_min_version": "7.0",
-			"strict_max_version": "10.*"
+			"strict_max_version": "11.*"
 		}
 	}
 }
